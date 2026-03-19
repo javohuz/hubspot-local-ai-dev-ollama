@@ -49,7 +49,7 @@ ollama --version
 Recommended model:
 
 ```bash
-ollama pull llama3.1:8b
+ollama pull llama3:8b
 ```
 
 Alternative models:
@@ -72,13 +72,13 @@ ollama list
 ### Remove a model
 
 ```bash
-ollama rm llama3.1:8b
+ollama rm llama3:8b
 ```
 
 ### Update model
 
 ```bash
-ollama pull llama3.1:8b
+ollama pull llama3:8b
 ```
 
 ---
@@ -86,7 +86,7 @@ ollama pull llama3.1:8b
 # ▶️ 4. Run AI Model
 
 ```bash
-ollama run llama3.1:8b
+ollama run llama3:8b
 ```
 
 Example prompt:
@@ -208,7 +208,7 @@ du -sh ~/.ollama
 
 # 💡 Recommended Model
 
-* **llama3.1:8b** → Best balance (recommended)
+* **llama3:8b** → Best balance (recommended)
 * **mistral** → Faster, lightweight
 * **deepseek-coder** → Best for coding tasks
 
